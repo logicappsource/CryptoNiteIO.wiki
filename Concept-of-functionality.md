@@ -1,7 +1,7 @@
 Welcome to the CryptoNiteIO wiki!
 
 Home 
-![Home ](https://drive.google.com/a/nodes.dk/file/d/0B9oD1Qg94_3XLVJSaFRtQ3pmcG8/view?usp=sharing)
+https://drive.google.com/a/nodes.dk/file/d/0B9oD1Qg94_3XLVJSaFRtQ3pmcG8/view?usp=sharing
 
 
 New Notification 
